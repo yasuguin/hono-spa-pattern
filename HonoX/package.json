@@ -10,7 +10,7 @@
   "private": true,
   "dependencies": {
     "@google/genai": "^1.30.0",
-    "hono": "^4.10.7",
+    "hono": "^4.13.26",
     "honox": "^0.1.51"
   },
   "devDependencies": {
